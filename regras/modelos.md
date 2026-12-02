@@ -1,6 +1,6 @@
 # Modelos: nota × custo
 
-**Pesquisa de 18/11/2026.** Nota: Artificial Analysis Intelligence Index. Custo:
+**Pesquisa de 02/12/2026.** Nota: Artificial Analysis Intelligence Index. Custo:
 US$ por tarefa. Cada célula é nota · custo. **Negrito** = na fronteira;
 ✗ = dominada (outra opção dá nota ≥ por custo ≤: nunca sugerir).
 
@@ -16,7 +16,7 @@ Preço por MTok (entrada/saída): Fable 5.2 $8/$40 · Opus 5.5 $4/$20 · Sonnet 
 $2/$10 · Haiku 5.5 $0,10/$0,50 (sem nota na régua; é para tarefa mecânica).
 
 Os números vêm de blogs que transcrevem os gráficos de lançamento da Anthropic,
-não do original. Fontes: [beri.net](https://www.beri.net/article/claude-sonnet-5-5-vs-opus-5-5-cost-per-task-matched-score-effort-between-tools-migration) ·
+não do original; nota e custo por esforço não foram reconferidos em 02/12/2026 (sites das fontes fora da rede da rotina), só os preços. Fontes: [beri.net](https://www.beri.net/article/claude-sonnet-5-5-vs-opus-5-5-cost-per-task-matched-score-effort-between-tools-migration) ·
 [1023jack.com](https://1023jack.com/news/claude-fable-5-2-is-the-new-1-ai-model-what-each-effort-level-costs-you-per-task/) ·
 [digitalapplied.com](https://www.digitalapplied.com/blog/sonnet-5-5-or-opus-5-5-effort-level-cost-per-task) ·
 [preços e esforço](https://platform.claude.com/docs/en/build-with-claude/effort).
