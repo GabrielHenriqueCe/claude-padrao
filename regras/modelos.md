@@ -1,6 +1,6 @@
 # Modelos: nota × custo
 
-**Pesquisa de 02/12/2026.** Nota: Artificial Analysis Intelligence Index. Custo:
+**Pesquisa de 09/12/2026.** Nota: Artificial Analysis Intelligence Index. Custo:
 US$ por tarefa. Cada célula é nota · custo. **Negrito** = na fronteira;
 ✗ = dominada (outra opção dá nota ≥ por custo ≤: nunca sugerir).
 
@@ -15,11 +15,10 @@ US$ por tarefa. Cada célula é nota · custo. **Negrito** = na fronteira;
 Preço por MTok (entrada/saída): Fable 5.2 $8/$40 · Opus 5.5 $4/$20 · Sonnet 5.5
 $2/$10 · Haiku 5.5 $0,10/$0,50 (sem nota na régua; é para tarefa mecânica).
 
-Os números vêm de blogs que transcrevem os gráficos de lançamento da Anthropic,
-não do original; nota e custo por esforço não foram reconferidos em 02/12/2026 (sites das fontes fora da rede da rotina), só os preços. Fontes: [beri.net](https://www.beri.net/article/claude-sonnet-5-5-vs-opus-5-5-cost-per-task-matched-score-effort-between-tools-migration) ·
+Os números vêm de blogs que transcrevem os gráficos de lançamento da Anthropic, não do original; nota e custo por esforço não foram reconferidos em 09/12/2026 (artificialanalysis.ai e os blogs fora da rede da rotina; só as notas Máx de Fable 5.2 (65), Opus 5.5 (58) e Sonnet 5.5 (56) e o custo Máx do Opus 5.5 (5,98) apareceram em busca e batem). Preços reconferidos em platform.claude.com em 09/12/2026, sem mudança, sem modelo Claude novo acima do Fable 5.2. Fontes: [beri.net](https://www.beri.net/article/claude-sonnet-5-5-vs-opus-5-5-cost-per-task-matched-score-effort-between-tools-migration) ·
 [1023jack.com](https://1023jack.com/news/claude-fable-5-2-is-the-new-1-ai-model-what-each-effort-level-costs-you-per-task/) ·
 [digitalapplied.com](https://www.digitalapplied.com/blog/sonnet-5-5-or-opus-5-5-effort-level-cost-per-task) ·
-[preços e esforço](https://platform.claude.com/docs/en/build-with-claude/effort).
+[preços](https://platform.claude.com/docs/en/about-claude/pricing) · [esforço](https://platform.claude.com/docs/en/build-with-claude/effort).
 
 Uma rotina semanal reescreve este arquivo no mesmo formato, com a data nova e a
 fronteira recalculada.
