@@ -5,8 +5,13 @@ description: Usar ao sugerir troca de modelo ou de esforço — quando o próxim
 
 # Trocar de modelo ou de esforço
 
-Os papéis ("o que decide", "o que executa", "o leve"; esforço "pouco",
-"normal", "o máximo") estão em "Modelo e esforço", no `padrao.md`.
+## Os papéis
+
+As regras falam em papel, porque os nomes mudam com o tempo:
+
+- **modelo:** "o que decide" (desenho, diagnóstico, defeito difícil), "o que
+  executa" (plano já aprovado), "o leve" (tarefa mecânica, sem escolha);
+- **esforço:** do nível que a tarefa exige, escolhido pela tabela abaixo.
 
 ## A tabela
 
@@ -21,7 +26,8 @@ sugerir.
 - **A maior nota pelo menor custo para a tarefa.** Julgar o nível que a
   tarefa exige, dizer esse nível em uma linha, e escolher na fronteira a opção
   mais barata que o atende, entre o que o menu da pessoa tem. Opção dominada
-  (outra dá nota ≥ por custo ≤) não se sugere.
+  (outra dá nota ≥ por custo ≤) não se sugere. Vale também para o plano e
+  para a sessão principal: nenhum papel tem esforço fixo.
 - **O Claude não vê o plano da pessoa.** A sessão diz qual modelo ele é, não
   quais aparecem no menu dela. Se o arquivo pessoal ou a memória não disserem,
   perguntar quais modelos e níveis de esforço o menu mostra e guardar a
@@ -45,9 +51,8 @@ sugerir.
   decisão. Nunca a cada resposta: aviso repetido ensina a ignorar.
 - **Plano em passos:** cada passo sai com o modelo e o esforço dele, no plano
   e no arquivo de contexto. Ao entrar num passo cuja indicação difere da
-  sessão atual, pedir a troca no fim da mensagem, com botões: "Parar aqui e
-  trocar para X · esforço Y" ou "Continuar como está". Onde não houver
-  botões, uma linha em negrito e as duas opções numeradas.
+  sessão atual, pedir a troca na pergunta do fim da mensagem, em texto e com
+  a recomendação: "Paro aqui para você trocar para X · esforço Y?".
 - **O passo no arquivo de contexto traz o que o leve precisa** para seguir
   sem a conversa: o arquivo, o método, o que fica pronto no fim, e o que não é
   dele decidir (aí ele para e pede o que decide).

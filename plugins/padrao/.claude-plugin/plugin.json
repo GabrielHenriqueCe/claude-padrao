@@ -1,6 +1,6 @@
 {
   "name": "padrao",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Depurar com método, revisar C# e telas, escrever web moderna, avisar quando o contexto enche e fechar a sessão, trocar de modelo, abrir sessão filha",
   "author": {
     "name": "Gabriel Henrique Cé"
