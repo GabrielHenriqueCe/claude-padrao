@@ -7,7 +7,7 @@ elas um arquivo pessoal próprio, fora daqui (ver "Instalar numa máquina").
 claude-padrao/
 ├── .claude-plugin/marketplace.json   o catálogo que o Claude Code lê
 ├── regras/
-│   ├── padrao.md                     todo projeto: como trabalhar, Git, o que entra em toda sessão, código, plano
+│   ├── padrao.md                     todo projeto: como trabalhar, Git, contexto, código, plano
 │   ├── modelos.md                    tabela de nota × custo por modelo e esforço (a skill trocar-modelo lê)
 │   ├── csharp.md                     quem importar: camadas, static, enum, DTO, web com banco
 │   └── aprendizado.md                quem importar: a pessoa escreve, o Claude orienta em passos
